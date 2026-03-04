@@ -1,0 +1,39 @@
+# ─── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ─── Distribution / Build ───────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ─── Virtual Environments ───────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Environment & Secrets ──────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Project Data (generated at runtime) ───────────────────
+data/raw_sales_data.csv
+data/rejected_records.csv
+
+# ─── Logs ───────────────────────────────────────────────────
+*.log
+
+# ─── IDEs & Editors ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── OS Artefacts ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
